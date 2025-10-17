@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+{% load static %}
+<html  >
+<head>
+
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Mobirise v5.8.6, mobirise.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <link rel="shortcut icon" href="{% static 'EMS/assets/images/logo5.png'%}" type="image/x-icon">
+  <meta name="description" content="">
+  
+  
+  <title>Payment</title>
+  <link rel="stylesheet" href="{% static 'EMS/assets/web/assets/mobirise-icons2/mobirise2.css'%}">
+  <link rel="stylesheet" href="{% static 'EMS/assets/bootstrap/css/bootstrap.min.css'%}">
+  <link rel="stylesheet" href="{% static 'EMS/assets/bootstrap/css/bootstrap-grid.min.css'%}">
+  <link rel="stylesheet" href="{% static 'EMS/assets/bootstrap/css/bootstrap-reboot.min.css'%}">
+  <link rel="stylesheet" href="{% static 'EMS/assets/parallax/jarallax.css'%}">
+  <link rel="stylesheet" href="{% static 'EMS/assets/animatecss/animate.css'%}">
+  <link rel="stylesheet" href="{% static 'EMS/assets/theme/css/style.css'%}">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,700;1,400;1,700&display=swap&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,700;1,400;1,700&display=swap&display=swap"></noscript>
+  <link rel="preload" as="style" href="{% static 'EMS/assets/mobirise/css/mbr-additional.css'%}"><link rel="stylesheet" href="{% static 'EMS/assets/mobirise/css/mbr-additional.css'%}" type="text/css">
+
+  
+  
+  
+</head>
+<body>
+  
+  <section data-bs-version="5.1" style="height:750px;" class="info3 cid-tHnBg4sdlx mbr-parallax-background" id="info3-1">    
+    <div class="container-fluid">
+        <div class="row justify-content-center">
+            <div class="card col-12 col-lg-10">
+                <div class="card-wrapper">
+                    <div class="card-box align-center">
+                        <h4 class="card-title mbr-fonts-style align-center mb-4 display-1">
+                            <strong>{{Stat}}</strong></h4>
+                        <p class="mbr-text mbr-fonts-style mb-4 display-7">Transaction ID: {{TID}}</p>
+                        <p class="mbr-text mbr-fonts-style mb-4 display-7">MID: {{MID}}</p>
+                        <p class="mbr-text mbr-fonts-style mb-4 display-7">Please Save Your Transaction ID for any Issue Report.</p>
+                        <div class="mbr-section-btn mt-3"><a class="btn btn-secondary display-4" href="{{URL}}">Go Back TO Application</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<script src="{% static 'EMS/assets/bootstrap/js/bootstrap.bundle.min.js'%}"></script>  
+<script src="{% static 'EMS/assets/parallax/jarallax.js'%}"></script>  
+<script src="{% static 'EMS/assets/smoothscroll/smooth-scroll.js'%}"></script>  
+<script src="{% static 'EMS/assets/ytplayer/index.js'%}"></script>  
+<script src="{% static 'EMS/assets/theme/js/script.js'%}"></script>  
+  
+  
+    <input name="animation" type="hidden">
+  </body>
+</html>
